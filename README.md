@@ -4,7 +4,6 @@
 <h1 align="center">Hi 👋, I'm Minh Hieu Huynh</h1>
 <h3 align="center">A student at University of Information Technology pursuing the field of Artificial Intelligence</h3>
 
-
 <p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=hieuhm2" alt="healer-h" /></a> </p>
 
 <div style="text-align:justify">
