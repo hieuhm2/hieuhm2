@@ -25,6 +25,7 @@ I'm a backend engineer at **Zalo** and a master's student in Computer Science. A
 
 - [**Reading the Signs: A Graph-Based System for Multimodal Information Retrieval on Vietnamese Traffic Law**](https://aclanthology.org/2025.vlsp-1.49.pdf), VLSP 2025 (ACL Anthology), first author
 - [**Local Focus, Global Coverage: A Hybrid Retrieval Architecture for Legal Text**](https://ieeexplore.ieee.org/document/11309639), IEEE KSE 2025, first author
+- [**Tournament-Inspired Elimination Reranking for Multi-Modal Video Retrieval**](https://doi.org/10.1007/978-981-92-2597-2_43), SOICT 2025 (Springer CCIS, vol. 2915), co-author
 
 ## Competitions
 
