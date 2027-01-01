@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://hieuhm2.github.io"><img src="assets/contact-portfolio.svg" height="40" alt="Portfolio" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/hieuhm2/"><img src="assets/contact-linkedin.svg" height="40" alt="LinkedIn" /></a>&nbsp;
-  <a href="mailto:uit.huynhminhhieu@gmail.com"><img src="assets/contact-email.svg" height="40" alt="Gmail" /></a>
+  <a href="mailto:uit.huynhminhhieu@gmail.com"><img src="assets/contact-gmail.svg" height="40" alt="Gmail" /></a>
 </p>
 
 ## About me

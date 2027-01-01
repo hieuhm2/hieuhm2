@@ -328,6 +328,6 @@ if __name__ == "__main__":
            '<rect x="14" y="10" width="20" height="20" rx="3.5" fill="#0A66C2"/>'
            '<g fill="#fff"><circle cx="18.9" cy="15" r="1.6"/><rect x="17.5" y="17.8" width="2.8" height="8.7"/>'
            '<path d="M22 17.8h2.7v1.2c.5-.8 1.4-1.4 2.7-1.4 2.4 0 3.3 1.5 3.3 3.9v5h-2.8v-4.5c0-1.2-.3-2-1.4-2-1.2 0-1.7.8-1.7 2.1v4.4H22z"/></g>')
-    button("contact-email.svg", "Gmail",
+    button("contact-gmail.svg", "Gmail",
            f'<g fill="none" stroke="{BLUE}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">'
            '<rect x="14" y="12" width="20" height="16" rx="3"/><path d="M15 14.5l9 7 9-7"/></g>')
