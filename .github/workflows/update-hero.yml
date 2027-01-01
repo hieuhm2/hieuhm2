@@ -1,0 +1,36 @@
+name: Update hero
+
+on:
+  schedule:
+    - cron: "17 1 1 * *" # monthly, 08:17 on the 1st in Vietnam
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.15"
+      - run: pip install -r scripts/requirements.txt
+      - run: python scripts/build_svgs.py
+      - name: Commit if the SVGs changed
+        run: |
+          git add assets
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update years of experience"
+          git push
+      # GitHub disables schedules after 60 days without repo activity; re-enabling resets that.
+      - name: Keep the schedule alive
+        if: always()
+        run: gh workflow enable update-hero.yml
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}

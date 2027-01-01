@@ -1,19 +1,35 @@
-![image](https://user-images.githubusercontent.com/10498744/210012254-234538ff-d198-48aa-8964-37e6fd45d227.gif)
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Hi, I'm Minh Hieu, Backend Engineer and Researcher. A 3D globe of the tools I work with rotates next to the intro." />
+</p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/hieuhm2/"><img src="assets/contact-linkedin.svg" height="40" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:uit.huynhminhhieu@gmail.com"><img src="assets/contact-email.svg" height="40" alt="Email: uit.huynhminhhieu@gmail.com" /></a>
+</p>
 
-<h1 align="center">Hi 👋, I'm Minh Hieu Huynh</h1>
-<h3 align="center">A student at University of Information Technology pursuing the field of Artificial Intelligence</h3>
+## About me
 
-<p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=hieuhm2" alt="healer-h" /></a> </p>
+I'm a backend engineer at **Zalo** and a master's student in Computer Science. At work I build event-driven systems for a large-scale social product. In research I focus on information retrieval and question answering, mostly for Vietnamese legal text.
 
-<div style="text-align:justify">
-🥇 I am a four-year student at University of Information Technology with a deep passion for Artificial Intelligence (AI). My goal is to become an AI Engineer, and I am currently diving into the world of advanced technologies related to Large Language Models (LLMs) and Generative AI (GenAI). With relentless curiosity and dedication, I am constantly exploring and researching these cutting-edge fields, eager to discover new and exciting breakthroughs. This journey is shaping my path toward becoming a leading expert in AI, and I am excited to share my progress and insights with all of you.
-</div>
+- 💼 **Software Engineer** at Zalo (VNG Corporation)
+- 🎓 **M.Sc. in Computer Science** (in progress), Ho Chi Minh City University of Science, VNU-HCM
+- 🏆 **B.Sc. in Information Technology**, University of Information Technology, VNU-HCM. GPA 9.18/10, top 3 of my major
 
----
+## Technical stack
 
+- **Languages:** Java, Python
+- **Backend:** Kafka, Redis, MySQL, NoSQL, event-driven and distributed systems
+- **AI:** RAG, LLM-based test generation, agentic coding with Claude Code
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a>   <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a>  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> </p>
-</div>
-</div>
+## Publications
+
+- [**Reading the Signs: A Graph-Based System for Multimodal Information Retrieval on Vietnamese Traffic Law**](https://aclanthology.org/2025.vlsp-1.49.pdf), VLSP 2025 (ACL Anthology), first author
+- [**Local Focus, Global Coverage: A Hybrid Retrieval Architecture for Legal Text**](https://ieeexplore.ieee.org/document/11309639), IEEE KSE 2025, first author
+
+## Competitions
+
+I led the team in each of these:
+
+- **Top 2**, VLSP 2025 Shared Task: multimodal legal retrieval
+- **Top 2**, Automated Legal QA Competition 2025: hybrid legal retrieval
+- **Top 5**, GDG on Campus Hackathon 2025 (Southern Finals): RAG healthcare assistant
