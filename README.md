@@ -11,6 +11,8 @@
 
 I'm a backend engineer at **Zalo** and a master's student in Computer Science. At work I build event-driven systems for a large-scale social product. In research I focus on information retrieval and question answering, mostly for Vietnamese legal text.
 
+🌐 **Portfolio:** [hieuhm2.github.io](https://hieuhm2.github.io)
+
 - 💼 **Software Engineer** at Zalo (VNG Corporation)
 - 🎓 **M.Sc. in Computer Science** (in progress), Ho Chi Minh City University of Science, VNU-HCM
 - 🏆 **B.Sc. in Information Technology**, University of Information Technology, VNU-HCM. GPA 9.18/10, top 3 of my major
