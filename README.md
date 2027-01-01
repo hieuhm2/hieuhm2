@@ -3,15 +3,14 @@
 </p>
 
 <p align="center">
+  <a href="https://hieuhm2.github.io"><img src="assets/contact-portfolio.svg" height="40" alt="Portfolio" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/hieuhm2/"><img src="assets/contact-linkedin.svg" height="40" alt="LinkedIn" /></a>&nbsp;
-  <a href="mailto:uit.huynhminhhieu@gmail.com"><img src="assets/contact-email.svg" height="40" alt="Email: uit.huynhminhhieu@gmail.com" /></a>
+  <a href="mailto:uit.huynhminhhieu@gmail.com"><img src="assets/contact-email.svg" height="40" alt="Gmail" /></a>
 </p>
 
 ## About me
 
 I'm a backend engineer at **Zalo** and a master's student in Computer Science. At work I build event-driven systems for a large-scale social product. In research I focus on information retrieval and question answering, mostly for Vietnamese legal text.
-
-🌐 **Portfolio:** [hieuhm2.github.io](https://hieuhm2.github.io)
 
 - 💼 **Software Engineer** at Zalo (VNG Corporation)
 - 🎓 **M.Sc. in Computer Science** (in progress), Ho Chi Minh City University of Science, VNU-HCM
