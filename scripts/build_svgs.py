@@ -295,7 +295,7 @@ def hero():
 
     fade_in(svg, .44)
     svg.add(f'<line x1="64" y1="284" x2="652" y2="284" stroke="{LINE}" stroke-width="1.5"/>')
-    stats = [(64, f"{full_years(SWE_SINCE, date.today())}+ YoE", "Software Engineer", f"since {SWE_SINCE:%m/%Y}"),
+    stats = [(64, f"{full_years(SWE_SINCE, date.today())}+ YoE", "Software Engineer", ""),
              (270, "9.18 / 10", "GPA, B.Sc. in IT at UIT", "top 3 of my major"),
              (488, "M.Sc.", "Computer Science", "at HCMUS, in progress")]
     for x, big, a, b in stats:
